@@ -821,7 +821,7 @@
         const now = new Date()
 
         const currentYear = now.getFullYear()
-        const newYear = new Date(currentYear+1, 0, 1, 0, 0, 0) // 1 Jan next year
+        const newYear = new Date(2027, 0, 1, 0, 0, 0) // 1 Jan next year
         const difference = newYear.getTime() - now.getTime()
 
         if (difference <= 0) {
